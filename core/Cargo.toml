@@ -1,0 +1,9 @@
+[package]
+name = "widgets-core"
+description = "Nucleo compartido de Mate: contrato de los widgets, dibujo, red y utilidades"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+windows.workspace = true

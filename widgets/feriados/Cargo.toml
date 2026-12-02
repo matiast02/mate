@@ -1,0 +1,9 @@
+[package]
+name = "widget-feriados"
+description = "Widget: dias que faltan para el proximo feriado en Argentina (ArgentinaDatos)"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+widgets-core.workspace = true
+serde_json.workspace = true

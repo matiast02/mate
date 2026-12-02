@@ -1,0 +1,9 @@
+[package]
+name = "icono"
+description = "Genera mate.ico y lo pone como icono de Mate.exe (lo usa build.ps1)"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+widgets-core.workspace = true
+windows.workspace = true

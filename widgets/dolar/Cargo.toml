@@ -1,0 +1,9 @@
+[package]
+name = "widget-dolar"
+description = "Widget: cotizacion del dolar en Argentina (DolarApi + ArgentinaDatos)"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+widgets-core.workspace = true
+serde_json.workspace = true

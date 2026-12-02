@@ -1,0 +1,10 @@
+# compilacion de Rust
+target/
+
+# programas compilados: se publican en Releases de GitHub
+*.exe
+
+# datos y configuracion locales de cada usuario
+cache/
+widgets.json
+widgets/dolar/legacy/config.json

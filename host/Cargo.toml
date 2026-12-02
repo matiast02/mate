@@ -1,0 +1,16 @@
+[package]
+name = "mate"
+description = "Widget padre: muestra en la barra de tareas los widgets activados"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "Mate"
+path = "src/main.rs"
+
+[dependencies]
+widgets-core.workspace = true
+widget-dolar.workspace = true
+widget-feriados.workspace = true
+serde_json.workspace = true
+windows.workspace = true
